@@ -20,23 +20,18 @@
 # Game Play Screen Shots
 
 -- Start
-
 ![beginGame](https://user-images.githubusercontent.com/76069841/170834240-59958a48-d404-4522-a215-504454ef0f0b.png)
 
 -- First question
-
 ![firstQuestion](https://user-images.githubusercontent.com/76069841/170834256-8d47ae14-3714-4767-ac19-b38e07b384a8.png)
 
 --First Guess from the Game
-
 ![firstGuess](https://user-images.githubusercontent.com/76069841/170834270-11a9b751-b4e3-498d-8910-7f55fa0947ab.png)
 
 -- Make the Game Smarter!
-
 ![youWon](https://user-images.githubusercontent.com/76069841/170834287-13af59f9-ded5-45fa-889e-0caae5b54f4e.png)
 
 -- The game won!
-
 ![IWin](https://user-images.githubusercontent.com/76069841/170834304-aa1fc1b8-aac2-4117-b5a9-f82deab32e65.png)
 
 
